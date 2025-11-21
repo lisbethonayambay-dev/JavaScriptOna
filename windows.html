@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Windows</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div id="cabecera">
+        <h1>Praticas JavaScript</h1>
+    </div>
+
+    <div id="menu">
+        <a href="index.html" class="item_menu">CONSOLA</a>
+        <a href="funciones.html" class="item_menu">FUNCIONES</a>
+        <a href="eventos.html" class="item_menu">EVENTOS</a>
+        <a href="location.html" class="item_menu">UBICACIÓN</a>
+        <a href="windows.html" class="item_menu">WINDOWS</a>
+        <a href="DOM.html" class="item_menu">DOM</a>
+        <a href="css.html" class="item_menu">CSS</a>
+    </div>
+
+    <script>
+        alert("Hola mundo");
+        var nombre = prompt("¿Cual es tu nombre?");
+        alert("Hola "+nombre);
+
+        var respuesta = confirm("¿Quieres seguir aprendiendo JavaScript?");
+
+        if(respuesta == true){
+            alert("Bienvenido al Curso")
+        }else{
+            alert(":(");
+        }
+    </script>
+</body>
+
+</html>
